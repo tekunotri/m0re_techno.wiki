@@ -13,3 +13,9 @@ xcd859 - “background_gravelpit” menu background
 Niterux - “serenity” menu background from [here](https://github.com/Niterux/xhud)
 
 and many more i don’t recall, very appreciated
+
+## Special Thanks
+
+everyone in huds.tf discord for helping me with any issues i had while editing the hud
+
+
